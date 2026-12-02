@@ -93,10 +93,10 @@ The report gathers a month, quarter, year or custom range into one printable doc
 
 ## Rights
 
-Copyright © 2026 [[Giovanni Cosentino]]. **All rights reserved.**
+Copyright © 2026 Giovanni Cosentino. **All rights reserved.**
 
 The program, its source code, design and documentation are proprietary. The text and images in this repository are for viewing only. No permission is granted to copy, modify, merge, publish, distribute, sublicense, sell, or create derivative works without prior written permission. See [LICENSE](LICENSE).
 
 ## Contact
 
-[[GCosentino@zoho.com]]
+GCosentino@zoho.com
